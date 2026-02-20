@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI 性格测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MBTI 性格测试</h1>
+            <p>探索你的性格类型，了解真实的自己</p>
+        </header>
+        
+        <main>
+            <section id="test-section">
+                <div id="question-container">
+                    <h2 id="question-number">问题 1/60</h2>
+                    <p id="question-text">在社交场合中，你更喜欢：</p>
+                    <div class="options">
+                        <button class="option" data-score="E">A. 与许多人互动，享受热闹的氛围</button>
+                        <button class="option" data-score="I">B. 与少数亲密的朋友交流，享受安静的时光</button>
+                    </div>
+                </div>
+                <div class="navigation">
+                    <button id="prev-btn" disabled>上一题</button>
+                    <button id="next-btn">下一题</button>
+                    <button id="submit-btn" style="display: none;">提交测试</button>
+                </div>
+            </section>
+            
+            <section id="result-section" style="display: none;">
+                <h2>测试结果</h2>
+                <div class="result-card">
+                    <h3 id="personality-type">你的性格类型是：ENFP</h3>
+                    <p id="personality-description">你是一个充满活力、富有创造力的人，善于表达自己的想法和感受。</p>
+                    <div class="result-details">
+                        <div class="result-item">
+                            <span>E/I:</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 70%;"></div>
+                            </div>
+                            <span id="ei-score">E</span>
+                        </div>
+                        <div class="result-item">
+                            <span>S/N:</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 60%;"></div>
+                            </div>
+                            <span id="sn-score">N</span>
+                        </div>
+                        <div class="result-item">
+                            <span>T/F:</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 40%;"></div>
+                            </div>
+                            <span id="tf-score">F</span>
+                        </div>
+                        <div class="result-item">
+                            <span>J/P:</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 30%;"></div>
+                            </div>
+                            <span id="jp-score">P</span>
+                        </div>
+                    </div>
+                </div>
+                <button id="restart-btn">重新测试</button>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2026 MBTI 测试</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
